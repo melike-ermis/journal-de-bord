@@ -187,17 +187,6 @@ if (fx) {
   // Mur du Nudge Challenge : intentions → tampon → inscriptions
   track($('.wall-demo'), 'pin', (p, el) => { el.dataset.stage = p < .34 ? 1 : p < .62 ? 2 : 3; });
 
-  // Compteur #TeamSeas piloté par le défilement
-  const seasNum = $('.seas-num');
-  track($('.seas'), 'pin', (p, el) => {
-    const q = 1 - (1 - clamp01(p / .8)) ** 3;
-    seasNum.textContent = fmt.format(Math.round(34e6 * q));
-    el.style.setProperty('--q', q.toFixed(4));
-  });
-
-  // « Oui, mais à six conditions, et pas toutes seules. »
-  track($('.oui'), 'pin', (p, el) => { el.dataset.stage = p < .06 ? 0 : p < .34 ? 1 : p < .6 ? 2 : 3; });
-
   // Courbe de ma position : le tracé se dessine, les points apparaissent dans l'ordre
   const path = $('.trajectory .path');
   if (path) path.style.strokeDasharray = '1 1';
