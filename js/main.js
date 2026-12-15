@@ -80,10 +80,10 @@ function updateNavigation() {
 }
 
 /* 7. Aiguille (ma position) et progression ---------------------------------------------------- */
-const hud = $('.hud'), hudVal = $('.hud-val'), hudLabel = $('.hud-label');
+const hud = $('.hud'), hudVal = $('.hud-val');
 const bar = $('.progress span');
 // Positions choisies pour chaque bloc (les curseurs .stance) : l'aiguille ne montre que ces valeurs,
-// jamais de chiffre intermédiaire, et n'apparaît que quelques secondes quand la position change
+// jamais de chiffre intermédiaire.
 const lastOf = sel => $$(sel).pop();
 const CHECKPOINTS = [[() => $('#s1'), 15], [() => $('#s2 .stance'), 20], [() => $('#s7 .stance'), 45], [() => lastOf('#s12 .stance'), 48], [() => $('#reponse'), 80]];
 let anchors = [], entryTops = [], hudStart = 0, hudEnd = 0;
@@ -94,7 +94,20 @@ function measure() {
   hudStart = absTop($('#s1') || document.body) - vh * .3;
   hudEnd = absTop($('#references') || document.body);
 }
-let hudKey = '', hudTimer = 0;
+// Le curseur parcourt les cinq positions choisies par Melike.
+const position = $('#position');
+const labels = ['Septembre', 'Bloc 1', 'Bloc 2', 'Bloc 3', 'Décembre'];
+function showPosition() {
+  const i = Number(position.value);
+  const score = CHECKPOINTS[i][1];
+  const label = labels[i] + ', ' + score + ' sur 100';
+  $('.needle').style.transform = 'rotate(' + ((score - 50) * 1.8) + 'deg)';
+  $$('.months span').forEach((el,k) => el.classList.toggle('current', k === i));
+  $('#reading').textContent = label;
+  position.setAttribute('aria-valuetext', label);
+}
+position.addEventListener('input', showPosition);
+showPosition();
 function updateHud() {
   const y = scrollY + vh * .5;
   const max = document.documentElement.scrollHeight - vh;
@@ -105,16 +118,9 @@ function updateHud() {
   anchors.forEach(([y0, v0]) => { if (y >= y0) v = v0; });
   hud.style.setProperty('--v', v);
   hudVal.textContent = v;
-  const position = anchors.findLastIndex(([top]) => y >= top);
-  const label = ['Septembre', 'Bloc 1', 'Bloc 2', 'Bloc 3', 'Décembre'][Math.max(0, position)];
-  const key = inRange ? String(v) : '';
-  if (key !== hudKey) {
-    hudKey = key;
-    hudLabel.textContent = label;
-    clearTimeout(hudTimer);
-    hud.classList.toggle('is-on', inRange);
-    if (inRange) hudTimer = setTimeout(() => hud.classList.remove('is-on'), 1600);
-  }
+  hud.classList.toggle('is-on', inRange);
+  hud.setAttribute('aria-label', 'Ma position, ' + v + ' sur 100. Voir ma réponse.');
+  $('.topbar').classList.toggle('on-cover', scrollY < $('.cover').offsetHeight - 60);
 }
 let scheduled = false;
 function tick() {
