@@ -404,7 +404,7 @@ html:not(.fx) .cover-q.q2 { margin-bottom: 2.2rem; }
 .oui-title .o2 { font-style: italic; color: var(--x3); }
 .oui-gauge { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 1rem; max-width: 760px; font: 500 .66rem var(--mono); letter-spacing: .12em; text-transform: uppercase; }
 .oui-gauge .trk { position: relative; height: 4px; background: linear-gradient(90deg, var(--b1), var(--b3) 50%, var(--b2)); }
-.oui-gauge i { position: absolute; top: 50%; left: 60%; width: 22px; height: 22px; translate: -50% -50%; border-radius: 50%; background: var(--fg); box-shadow: 0 0 0 5px var(--bg); }
+.oui-gauge i { position: absolute; top: 50%; left: 80%; width: 22px; height: 22px; translate: -50% -50%; border-radius: 50%; background: var(--fg); box-shadow: 0 0 0 5px var(--bg); }
 .oui-gauge i::after { content: attr(data-v); position: absolute; bottom: 170%; left: 50%; translate: -50% 0; font: 500 .8rem var(--mono); white-space: nowrap; }
 .answer-lede { font: 400 clamp(1.8rem, 3.4vw, 3.1rem)/1.16 var(--serif); letter-spacing: -.01em; max-width: 26em; padding: 10vh 0 8vh; }
 .hs-stage { display: flex; flex-direction: column; justify-content: center; gap: 2.4rem; padding: 10vh 0; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gut); scrollbar-width: none; }

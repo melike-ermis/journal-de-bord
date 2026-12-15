@@ -213,10 +213,10 @@ hz.forEach(h => track(h.section, 'pin', p => {
 /* 7. Aiguille (ma position) et progression ---------------------------------------------------- */
 const hud = $('.hud'), hudVal = $('.hud-val'), hudLabel = $('.hud-label');
 const bar = $('.progress span'), pct = $('.pct');
-// Positions notées à la fin de chaque bloc (les curseurs .stance) : l'aiguille ne montre que ces valeurs,
+// Positions choisies pour chaque bloc (les curseurs .stance) : l'aiguille ne montre que ces valeurs,
 // jamais de chiffre intermédiaire, et n'apparaît que quelques secondes quand la séance ou la position change
 const lastOf = sel => $$(sel).pop();
-const CHECKPOINTS = [[() => $('#s1'), 15], [() => $('#s2 .stance'), 35], [() => $('#s7 .stance'), 62], [() => lastOf('#s12 .stance'), 48], [() => $('#reponse'), 60]];
+const CHECKPOINTS = [[() => $('#s1'), 15], [() => $('#s2 .stance'), 20], [() => $('#s7 .stance'), 45], [() => lastOf('#s12 .stance'), 48], [() => $('#reponse'), 80]];
 let anchors = [], entryTops = [], hudStart = 0, hudEnd = 0;
 
 function measure() {
