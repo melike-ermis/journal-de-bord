@@ -1,33 +1,27 @@
 <!DOCTYPE html>
-<html lang="fr-CA" data-theme="night">
+<html lang="fr-CA">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="description" content="Journal de bord de Melike Ermis pour le cours MKG3311 Marketing à impact social (ESG UQAM, automne 2026).">
-<title>Journal de bord · Melike Ermis · MKG3311</title>
-<link rel="stylesheet" href="css/style.css?v=1215b">
-<link rel="preload" href="media/fonts/serif-400.woff2" as="font" type="font/woff2" crossorigin>
+<title>Journal de bord — Melike Ermis — MKG3311</title>
+<link rel="stylesheet" href="css/style.css?v=1215d">
 <link rel="preload" href="media/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
-<!-- .js : JavaScript actif · .fx : animations permises (absente si l'utilisateur a demandé moins d'animations) -->
-<script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('fx')</script>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#introduction">Aller au contenu</a>
-<div class="grain" aria-hidden="true"></div>
 <div class="progress" aria-hidden="true"><span></span></div>
-
 <header class="topbar">
-  <a class="brand" href="#top">MKG3311 · Journal de bord</a>
+  <a class="brand" href="#top">Journal de bord</a>
   <nav aria-label="Chapitres">
-    <a href="#introduction"><i>01</i><span class="l">Introduction</span><span class="s">Intro</span></a>
-    <a href="#seances"><i>02</i><span class="l">Séances</span><span class="s">Séances</span></a>
-    <a href="#positif"><i>03</i><span class="l">Impact positif ?</span><span class="s">Synthèse</span></a>
-    <a href="#references"><i>04</i><span class="l">Références</span><span class="s">Réf.</span></a>
+    <a href="#introduction"><span class="l">Introduction</span><span class="s">Intro</span></a>
+    <a href="#seances"><span class="l">Séances</span><span class="s">Séances</span></a>
+    <a href="#positif"><span class="l">Impact positif ?</span><span class="s">Synthèse</span></a>
+    <a href="#references"><span class="l">Références</span><span class="s">Réf.</span></a>
   </nav>
-  <span class="pct" aria-hidden="true">000</span>
 </header>
-
 <!-- L'aiguille : ma position entre « problème » et « solution », mise à jour par js/main.js pendant la lecture -->
 <div class="hud" aria-hidden="true">
   <span class="hud-l">Problème</span>
@@ -35,140 +29,110 @@
   <span class="hud-r">Solution</span>
   <span class="hud-label">Septembre</span>
 </div>
-
 <main id="top">
-
-<!-- ======================================================================
-     COUVERTURE · scène épinglée : la question, puis l'aiguille se pose sur 15
-     ====================================================================== -->
-<section class="cover" data-theme="night" aria-labelledby="titre">
-  <div class="stage">
-    <div class="cover-top"><span>Journal de bord · Melike Ermis</span><span>MKG3311 · ESG UQAM · Automne 2026 · Groupe 21</span></div>
-    <h1 class="cover-title" id="titre">
-      <span class="ln"><span>Le marketing</span></span>
-      <span class="ln"><span>peut-il avoir un</span></span>
-      <span class="ln"><span><em>impact positif</em></span></span>
-      <span class="ln"><span>sur la société ?</span></span>
-    </h1>
-    <div class="cover-gauge" aria-hidden="true">
-      <div class="g-labels"><span>Problème</span><span>Solution</span></div>
-      <div class="g-track"><span class="g-dot"><b>15 / 100</b></span></div>
-    </div>
-    <p class="cover-q q1">Septembre. Pour moi, le marketing servait à enrichir les grandes entreprises. De la publicité et de l'argent, point.</p>
-    <p class="cover-q q2">Quinze séances plus tard, l'aiguille a bougé. <em>Voici comment.</em></p>
-    <div class="cover-bottom"><span>Présenté à Fabien Durif</span><a class="cue" href="#sommaire">Faire défiler</a></div>
+<section class="cover" aria-labelledby="titre">
+  <div class="mast">
+    <div class="byline"><strong>Melike Ermis</strong><span>Marketing à impact social</span></div>
+    <h1 id="titre">Le marketing<br>peut-il avoir un<br>impact positif<br>sur la société ?</h1>
+    <figure class="dial">
+      <img src="media/position.svg" width="600" height="405" alt="Ma position sur le marketing passe de 15 sur 100 en septembre à 80 sur 100 en décembre.">
+      <figcaption>En septembre, je voyais surtout le marketing comme un moyen de vendre. <a href="#reponse">Pourquoi j’ai changé d’avis</a></figcaption>
+    </figure>
+    <div class="credits"><span>MKG3311, groupe 21<br>ESG UQAM, automne 2026</span><span>Présenté à Fabien Durif</span><a href="#sommaire">Sommaire</a></div>
   </div>
 </section>
-
 <!-- ======================================================================
      SOMMAIRE
      ====================================================================== -->
-<section class="index" id="sommaire" data-theme="paper" aria-labelledby="sommaire-titre">
+<section class="index" id="sommaire" aria-labelledby="sommaire-titre">
   <div class="wrap">
     <p class="eyebrow">Sommaire</p>
-    <h2 class="display" id="sommaire-titre" data-split>Quatre blocs, sept moments clés.</h2>
+    <h2 class="display" id="sommaire-titre">Quatre blocs, sept moments clés.</h2>
     <ol class="index-list">
-      <li><a href="#introduction"><span class="n">01</span><span class="t">Introduction</span><span class="d">Mon point de départ, la méthode et le fil rouge</span><span class="arr" aria-hidden="true">↘</span></a></li>
-      <li><a href="#seances"><span class="n">02</span><span class="t">Les séances 1 à 15</span><span class="d">Une entrée datée par séance, rattachée à un bloc du cours</span><span class="arr" aria-hidden="true">↘</span></a></li>
-      <li><a href="#positif"><span class="n">03</span><span class="t">Impact positif ?</span><span class="d">Le tableau des notions, puis ma réponse argumentée</span><span class="arr" aria-hidden="true">↘</span></a></li>
-      <li><a href="#references"><span class="n">04</span><span class="t">Références</span><span class="d">54 sources, dont 20 académiques</span><span class="arr" aria-hidden="true">↘</span></a></li>
+      <li><a href="#introduction"><span class="t">Introduction</span><span class="d">Mon point de départ, la méthode et le fil rouge</span></a></li>
+      <li><a href="#seances"><span class="t">Les séances 1 à 15</span><span class="d">Une entrée datée par séance, rattachée à un bloc du cours</span></a></li>
+      <li><a href="#positif"><span class="t">Impact positif ?</span><span class="d">Le tableau des notions, puis ma réponse argumentée</span></a></li>
+      <li><a href="#references"><span class="t">Références</span><span class="d">54 sources, dont 20 académiques</span></a></li>
     </ol>
     <div class="five">
       <h3 class="eyebrow" id="elements-titre">Cinq chemins de lecture</h3>
       <ol aria-labelledby="elements-titre">
-        <li><b>01</b><span><strong><a href="#seances">Les blocs du cours</a></strong><br><a href="#s2">Mes achats</a> · <a href="#s5">Le diagnostic</a> · <a href="#s11">Les promesses</a> · <a href="#s13">Le bilan du projet</a></span></li>
-        <li><b>02</b><span><strong><a href="#s2">Les liens</a></strong><br><a href="#releve">Mon relevé de dépenses</a> · <a href="#publicites">Les publicités</a> · <a href="#s14">Mes habitudes</a></span></li>
-        <li><b>03</b><span><strong><a href="#s12">Une voix publique</a></strong><br>MrBeast, son public et la <a href="#campagne">campagne #TeamSeas</a></span></li>
-        <li><b>04</b><span><strong><a href="#documents">Le Nudge Challenge</a></strong><br><a href="#s7">La rétroaction</a> · <a href="#s9">La capsule</a> · <a href="#s13">La critique du prototype</a></span></li>
-        <li><b>05</b><span><strong><a href="#positif">La synthèse finale</a></strong><br><a href="#reponse">Ma réponse</a> · <a href="#changement">Ce que ce cours a changé pour moi</a></span></li>
+        <li><span><strong><a href="#seances">Les blocs du cours</a></strong><br><a href="#s2">Mes achats</a> — <a href="#s5">Le diagnostic</a> — <a href="#s11">Les promesses</a> — <a href="#s13">Le bilan du projet</a></span></li>
+        <li><span><strong><a href="#s2">Les liens</a></strong><br><a href="#releve">Mon relevé de dépenses</a> — <a href="#publicites">Les publicités</a> — <a href="#s14">Mes habitudes</a></span></li>
+        <li><span><strong><a href="#s12">Une voix publique</a></strong><br>MrBeast, son public et la <a href="#campagne">campagne #TeamSeas</a></span></li>
+        <li><span><strong><a href="#documents">Le Nudge Challenge</a></strong><br><a href="#s7">La rétroaction</a> — <a href="#s9">La capsule</a> — <a href="#s13">La critique du prototype</a></span></li>
+        <li><span><strong><a href="#positif">La synthèse finale</a></strong><br><a href="#reponse">Ma réponse</a> — <a href="#changement">Ce que ce cours a changé pour moi</a></span></li>
       </ol>
-
     </div>
   </div>
 </section>
-
 <!-- ======================================================================
      1. INTRODUCTION
      ====================================================================== -->
-<section class="chapter" id="introduction" data-theme="paper" aria-labelledby="intro-titre">
+<section class="chapter" id="introduction" aria-labelledby="intro-titre">
   <div class="wrap">
     <header class="chapter-open">
-      <span class="mega" aria-hidden="true">01</span>
-      <p class="eyebrow">Chapitre 1</p>
-      <h2 class="display" id="intro-titre" data-split>Introduction : un journal pour suivre un regard qui change</h2>
+      <h2 class="display" id="intro-titre">Introduction : un journal pour suivre un regard qui change</h2>
     </header>
-
-    <p class="scrub" data-scrub>Le 8 septembre, la première diapositive du cours posait une question simple : le marketing est-il un problème, une solution, les deux, ou est-ce que « ça dépend » ? Le cours ajoutait une phrase que j'ai gardée en tête toute la session : « Votre réponse de septembre n'a pas besoin d'être la même en décembre » <span class="cite">(<a href="#r-cours">Durif, 2026, séance 1</a>)</span>.</p>
-
+    <p class="scrub">Le 8 septembre, la première diapositive du cours posait une question simple : le marketing est-il un problème, une solution, les deux, ou est-ce que « ça dépend » ? Le cours ajoutait une phrase que j'ai gardée en tête toute la session : « Votre réponse de septembre n'a pas besoin d'être la même en décembre » <span class="cite">(<a href="#r-cours">Durif, 2026, séance 1</a>)</span>.</p>
     <div class="intro-grid">
       <div class="prose">
         <p>J’ai gardé les quinze séances comme repères. Pour suivre ce qui a changé dans ma façon de penser, on peut lire seulement les sept <em>moments clés</em>. Un lien à la fin de chacun de ces moments mène au suivant.</p>
         <p>Les encadrés <em>Relu plus tard</em> montrent les corrections que j’ai apportées en revenant sur mes notes. À partir de mon 15 de septembre, l’aiguille illustre cette relecture. En décembre, j’ai choisi les quatre autres valeurs en repensant à chaque bloc.</p>
       </div>
       <div class="voice">
-        <p class="eyebrow">Mon point de départ · septembre</p>
+        <p class="eyebrow">Mon point de départ — septembre</p>
         <p>Honnêtement, avant ce cours, le marketing était pour moi une manière d'enrichir les grandes entreprises. Je n'avais jamais vraiment cherché plus loin : je l'associais simplement à la publicité et à l'argent. Sur une échelle de 0 (« un problème ») à 100 (« une solution »), je me serais placée vers 15.</p>
         <div class="voice-gauge" aria-hidden="true"><span></span></div>
       </div>
     </div>
-
     <h3 class="h-sec">La méthode : quatre mouvements par entrée</h3>
     <ol class="method">
-      <li><span class="n">01</span><b>Décrire</b><span>Qu'est-ce qui m'a marquée ?</span></li>
-      <li><span class="n">02</span><b>Examiner et relier</b><span>Pourquoi est-ce important ?</span></li>
-      <li><span class="n">03</span><b>Prendre du recul</b><span>Qu’est-ce qui échappe à ma première impression ?</span></li>
-      <li><span class="n">04</span><b>Formuler</b><span>Et maintenant ?</span></li>
+      <li><b>Décrire</b><span>Qu'est-ce qui m'a marquée ?</span></li>
+      <li><b>Examiner et relier</b><span>Pourquoi est-ce important ?</span></li>
+      <li><b>Prendre du recul</b><span>Qu’est-ce qui échappe à ma première impression ?</span></li>
+      <li><b>Formuler</b><span>Et maintenant ?</span></li>
     </ol>
     <div class="prose"><p>Chaque entrée suit les quatre mouvements du guide du journal de bord, inspirés du modèle DEAL d'Ash et Clayton <span class="cite">(<a href="#r-ash">2009</a>)</span> : <strong>décrire</strong> ce qui m'a marquée, l'<strong>examiner et le relier</strong> au cours, <strong>prendre du recul</strong> sur ma propre interprétation, puis <strong>formuler</strong> ce que j'en retiens. Autrement dit : quoi ? pourquoi ? avec quel recul ? et maintenant ?</p></div>
-
     <div class="redline">
       <h3 class="eyebrow">Le fil rouge : l'écart entre dire et faire</h3>
       <p class="rl-big" aria-hidden="true"><span class="say">Dire</span><span class="neq">≠</span><span class="do">faire</span></p>
       <div class="prose"><p>En relisant mes entrées, une même idée revient dans presque tous les blocs : l'écart entre ce qu'on dit et ce qu'on fait. Le consommateur se dit responsable sans agir là où l'impact compte (<a href="#s2">séance 2</a>). L'étudiant s'inscrit sur un coup d'enthousiasme mais ne vient pas forcément (<a href="#s7">séance 7</a>). La marque promet plus que ce qu'elle peut prouver (<a href="#s11">séance 11</a>). Le créateur de contenu transforme la générosité en spectacle (<a href="#s12">séance 12</a>). Ce fil m'a servi à construire ma réponse finale.</p></div>
     </div>
-
     <ul class="blocs-map">
-      <li data-bloc="1"><span class="kicker">Bloc 1 · S1–S2</span><b>Pourquoi le marketing doit-il changer ?</b><span>Critiques, limites de la consommation, green gap.</span></li>
-      <li data-bloc="2"><span class="kicker">Bloc 2 · S3–S7</span><b>Comment changer réellement les comportements ?</b><span>Nudges, marketing social, terrain et prototype.</span></li>
-      <li data-bloc="3"><span class="kicker">Bloc 3 · S9–S12</span><b>Comment les organisations créent-elles un impact ?</b><span>Mesure, B Corp, écoblanchiment, influence.</span></li>
-      <li data-bloc="4"><span class="kicker">Bloc 4 · S13–S15</span><b>Quel marketing pour demain ?</b><span>Défendre le projet et prendre position.</span></li>
+      <li data-bloc="1"><span class="kicker">Bloc 1 — S1–S2</span><b>Pourquoi le marketing doit-il changer ?</b><span>Critiques, limites de la consommation, green gap.</span></li>
+      <li data-bloc="2"><span class="kicker">Bloc 2 — S3–S7</span><b>Comment changer réellement les comportements ?</b><span>Nudges, marketing social, terrain et prototype.</span></li>
+      <li data-bloc="3"><span class="kicker">Bloc 3 — S9–S12</span><b>Comment les organisations créent-elles un impact ?</b><span>Mesure, B Corp, écoblanchiment, influence.</span></li>
+      <li data-bloc="4"><span class="kicker">Bloc 4 — S13–S15</span><b>Quel marketing pour demain ?</b><span>Défendre le projet et prendre position.</span></li>
     </ul>
   </div>
 </section>
-
 <!-- ======================================================================
      2. DÉVELOPPEMENT : SÉANCES 1 À 15
      Modèle d'une entrée :
      <article class="entry" id="sN" data-n="N" data-bloc="1..4|0" data-short="titre court">
-       en-tête (méta, titre, thème, pastilles) puis <div class="moves"> avec 4 <section class="move">
+       en-tête (méta, titre, thème, notions) puis <div class="moves"> avec 4 <section class="move">
      ====================================================================== -->
 <section class="chapter" id="seances" aria-labelledby="seances-titre">
-  <header class="chapter-open wrap" data-theme="paper">
-    <span class="mega" aria-hidden="true">02</span>
-    <p class="eyebrow">Chapitre 2 · Développement</p>
-    <h2 class="display" id="seances-titre" data-split>Les séances 1 à 15</h2>
-    <p class="chapter-lede">Une entrée par séance, dans l'ordre du calendrier. La couleur indique le bloc. En bas de l'écran, l'aiguille suit ma position au fil de la lecture.</p>
+  <header class="chapter-open wrap">
+    <h2 class="display" id="seances-titre">Les séances 1 à 15</h2>
+    <p class="chapter-lede">Une entrée par séance, dans l'ordre du calendrier. La couleur du numéro indique le bloc. En bas de l'écran, l'aiguille suit ma position au fil de la lecture.</p>
   </header>
-
-  <!-- Bande horizontale des 15 séances : les vignettes sont construites par js/main.js à partir des articles -->
-  <nav class="strip" data-theme="night" aria-label="Les quinze séances">
+  <!-- Sommaire des 15 séances : les lignes sont construites par js/main.js à partir des articles -->
+  <nav class="strip" aria-label="Les quinze séances">
     <div class="strip-stage">
-      <p class="eyebrow strip-label"><span>15 séances · 4 blocs</span><span>Cliquer pour y aller</span></p>
       <ol class="strip-track"></ol>
     </div>
   </nav>
-
   <!-- ============================== BLOC 1 ============================== -->
-  <header class="opener" data-bloc="1" data-theme="b1">
-    <span class="opener-num" aria-hidden="true">1</span>
+  <header class="opener" data-bloc="1">
     <div class="opener-in wrap">
-      <p class="eyebrow">Bloc 1 · Séances 1 et 2</p>
-      <h3 class="display" data-split>Pourquoi le marketing doit-il changer ?</h3>
+      <p class="eyebrow">Bloc 1 — Séances 1 et 2</p>
+      <h3 class="display">Pourquoi le marketing doit-il changer ?</h3>
         <p class="opener-text">En relisant mes achats, je retrouve la même contradiction que dans le cours. Je savais déjà que je voulais faire attention à mes dépenses. Alors pourquoi est-ce que j’achetais quand même ?</p>
-      <div class="opener-keys"><strong>Moment clé</strong><a href="#s2"><small>02</small> Pourquoi j’ai acheté ces talons <span aria-hidden="true">↘</span></a></div>
+      <div class="opener-keys"><strong>Moment clé</strong><a href="#s2"><small>02</small> Pourquoi j’ai acheté ces talons </a></div>
     </div>
   </header>
-
   <!-- Séance 1 -->
   <article class="entry" id="s1" data-n="1" data-bloc="1" data-short="Problème ou solution ?">
     <div class="entry-main">
@@ -176,7 +140,7 @@
       <p class="entry-meta"><span class="num">Séance 01</span><time datetime="2026-09-08">Mardi 8 septembre</time><span class="format">En classe</span></p>
       <h3>Le marketing n'est ni moral ni immoral en soi</h3>
       <p class="theme">Introduction au marketing à impact social : le marketing peut-il changer la société ?</p>
-      <ul class="tags"><li data-el="1">Bloc 1</li><li>Démarketing</li><li>Défiance</li><li>Six conditions d'un impact crédible</li></ul>
+      <ul class="tags"><li>Bloc 1</li><li>Démarketing</li><li>Défiance</li><li>Six conditions d'un impact crédible</li></ul>
     </header>
     <div class="entry-body">
     <div class="moves">
@@ -203,15 +167,14 @@
     </div>
     </div>
   </article>
-
   <!-- Séance 2 -->
   <article class="entry" id="s2" data-n="2" data-bloc="1" data-short="Le green gap">
     <div class="entry-main">
     <header class="entry-head">
-      <p class="entry-meta"><span class="num">Séance 02</span><span class="key">Moment clé</span><time datetime="2026-09-15">Mardi 15 septembre</time><span class="format">En classe · intervention d'Équiterre</span></p>
+      <p class="entry-meta"><span class="num">Séance 02</span><span class="key">Moment clé</span><time datetime="2026-09-15">Mardi 15 septembre</time><span class="format">En classe — intervention d'Équiterre</span></p>
       <h3>Vouloir n'est pas pouvoir : le green gap et l'effet rebond</h3>
       <p class="theme">Du consommateur « roi » aux limites de la société de consommation</p>
-      <ul class="tags"><li data-el="1">Bloc 1</li><li data-el="2">Actualité et vécu</li><li>Green gap</li><li>Effet rebond</li><li>Éco-fatigue</li></ul>
+      <ul class="tags"><li>Bloc 1</li><li>Actualité et vécu</li><li>Green gap</li><li>Effet rebond</li><li>Éco-fatigue</li></ul>
     </header>
     <div class="entry-body">
     <div class="moves">
@@ -219,7 +182,7 @@
         <h4>Décrire <small>Qu'est-ce qui m'a marquée ?</small></h4>
         <p>Deux chiffres placés côte à côte : 89,2 % des Québécois se décrivent comme des consommateurs responsables, alors que l'empreinte de consommation estimée est d'environ 14,5 tonnes de CO₂e par personne et par an <span class="cite">(<a href="#r-bcr">OCR, 2026</a>)</span>. Et 64,8 % disent connaître peu ou pas du tout l'impact de leur consommation.</p>
         <p>L’intervention de <a href="#r-programme">Marie-Ève Leclerc, d’Équiterre</a>, nous a fait passer du consommateur au citoyen à travers deux cas : le BAPE et la transition énergétique. Une phrase en est restée : « faciliter un geste ne suffit pas si les citoyens n'ont aucune prise sur la suite » <span class="cite">(<a href="#r-cours">Durif, 2026, séance 2</a>)</span>.</p>
-        <div class="note life"><p class="kicker">Lien avec mon vécu · exercice 1 du cours (auto-ethnographie de ma consommation)</p><p>En voyant 679,92 $ pour trois jours, je me suis sentie coupable d’avoir dépensé autant pour des choses dont je pouvais me passer. Ce qui m’a déçue, c’est l’écart entre l’importance que j’accorde à bien gérer mon argent et ce que mon relevé disait de moi. Mes talons Steve Madden m’ont coûté 183,96 $. Sur le coup, les acheter me semblait évident. Quelques semaines après, je me demandais « mais pourquoi j’ai acheté ça ? » Ce qui m’a le plus surprise, c’est à quel point mes émotions avaient pesé dans ma décision.</p></div>
+        <div class="note life"><p class="kicker">Lien avec mon vécu — exercice 1 du cours (auto-ethnographie de ma consommation)</p><p>En voyant 679,92 $ pour trois jours, je me suis sentie coupable d’avoir dépensé autant pour des choses dont je pouvais me passer. Ce qui m’a déçue, c’est l’écart entre l’importance que j’accorde à bien gérer mon argent et ce que mon relevé disait de moi. Mes talons Steve Madden m’ont coûté 183,96 $. Sur le coup, les acheter me semblait évident. Quelques semaines après, je me demandais « mais pourquoi j’ai acheté ça ? » Ce qui m’a le plus surprise, c’est à quel point mes émotions avaient pesé dans ma décision.</p></div>
       </section>
       <section class="move">
         <h4>Examiner et relier <small>Pourquoi est-ce important ?</small></h4>
@@ -242,7 +205,7 @@
     </div>
     </div>
     <div class="extra">
-      <div class="duel" data-theme="night">
+      <div class="duel">
         <div class="duel-a"><b>89,2 %</b><span>des Québécois se disent consommateurs responsables</span></div>
         <div class="duel-vs" aria-hidden="true">≠</div>
         <div class="duel-b"><b>14,5 t</b><span>de CO₂e par personne et par an : l'empreinte de consommation estimée</span></div>
@@ -250,14 +213,14 @@
         <p class="source">Baromètre de la consommation responsable 2026 (OCR), cité dans le cours, séance 2.</p>
       </div>
       <aside class="note later reveal">
-        <p class="kicker">Relu plus tard · après la séance 7</p>
+        <p class="kicker">Relu plus tard — après la séance 7</p>
         <p>La question « capacité d'agir ou pression ? » est devenue notre test pour le mur. Un post-it qui dit « je pourrais aider » ajoute de la bonne conscience, pas de la capacité d'agir. C'est ce que la rétroaction du 20 octobre nous a reproché.</p>
       </aside>
       <figure id="releve" class="viz bars mine reveal" data-bloc="1">
         <figcaption>Mes trois jours de septembre : 16 achats, 679,92 $, dont 68 % en vêtements</figcaption>
-        <div class="bar"><span>« J'en avais vraiment besoin » : d'accord · 4 achats (eau, dentiste, capsules de café, huile pour les cheveux)</span><b>119,43 $</b><div class="fill"><span style="--v:17.6"></span></div></div>
-        <div class="bar"><span>Neutre · 2 achats (les talons et un hoodie)</span><b>333,43 $</b><div class="fill"><span style="--v:49"></span></div></div>
-        <div class="bar"><span>En désaccord · 10 achats (legging, bubble teas, poutine, lip gloss…)</span><b>227,06 $</b><div class="fill"><span style="--v:33.4"></span></div></div>
+        <div class="bar"><span>« J'en avais vraiment besoin » : d'accord — 4 achats (eau, dentiste, capsules de café, huile pour les cheveux)</span><b>119,43 $</b><div class="fill"><span style="--v:17.6"></span></div></div>
+        <div class="bar"><span>Neutre — 2 achats (les talons et un hoodie)</span><b>333,43 $</b><div class="fill"><span style="--v:49"></span></div></div>
+        <div class="bar"><span>En désaccord — 10 achats (legging, bubble teas, poutine, lip gloss…)</span><b>227,06 $</b><div class="fill"><span style="--v:33.4"></span></div></div>
         <p class="read">Les talons et le hoodie représentent à eux seuls presque la moitié de mes dépenses. Pourtant, dans mon <a href="#r-ex1">exercice</a>, c’est en additionnant les bubble teas, la poutine et les autres petits achats que j’ai écrit « ça me choque ». Je voyais tout de suite le prix des talons. Quelques dollars à la fois, je ne voyais plus le total. Je comprends mieux pourquoi une offre à petit prix peut me faire dépenser davantage.</p>
         <p class="source">Mon relevé de l'exercice 1 <a href="#r-ex1">(Ermis, 2026)</a>, colonne « J'avais vraiment besoin de ce produit/service ».</p>
       </figure>
@@ -298,28 +261,25 @@
         <p>De 15 à 20. Je vois mieux le rôle du prix et des choix qu’on me propose. Mais quand je pense à mes achats, ce qui me frappe surtout, c’est la facilité avec laquelle le marketing m’encourage à consommer davantage.</p>
       </figure>
     </div>
-    <div class="wrap next-key"><a href="#s5"><span>Moment clé suivant</span>05 · Les étudiants oubliés →</a></div>
+    <div class="wrap next-key"><a href="#s5"><span>Moment clé suivant</span>05 — Les étudiants oubliés</a></div>
   </article>
-
   <!-- ============================== BLOC 2 ============================== -->
-  <header class="opener" data-bloc="2" data-theme="b2">
-    <span class="opener-num" aria-hidden="true">2</span>
+  <header class="opener" data-bloc="2">
     <div class="opener-in wrap">
-      <p class="eyebrow">Bloc 2 · Séances 3 à 7</p>
-      <h3 class="display" data-split>Comment le marketing peut-il réellement changer les comportements ?</h3>
+      <p class="eyebrow">Bloc 2 — Séances 3 à 7</p>
+      <h3 class="display">Comment le marketing peut-il réellement changer les comportements ?</h3>
         <p class="opener-text">Notre équipe avait trouvé une façon très simple de participer. Il a fallu deux rétroactions pour comprendre à qui on s’adressait et ce qu’on voulait vraiment faciliter.</p>
-      <div class="opener-keys"><strong>Moments clés</strong><a href="#s5"><small>05</small> Les étudiants qu’on avait oubliés <span aria-hidden="true">↘</span></a><a href="#s7"><small>07</small> Un mur plein, une salle vide ? <span aria-hidden="true">↘</span></a></div>
+      <div class="opener-keys"><strong>Moments clés</strong><a href="#s5"><small>05</small> Les étudiants qu’on avait oubliés </a><a href="#s7"><small>07</small> Un mur plein, une salle vide ? </a></div>
     </div>
   </header>
-
   <!-- Séance 3 -->
   <article class="entry" id="s3" data-n="3" data-bloc="2" data-short="Les nudges">
     <div class="entry-main">
     <header class="entry-head">
-      <p class="entry-meta"><span class="num">Séance 03</span><time datetime="2026-09-22">Mardi 22 septembre</time><span class="format">En classe · intervention d'Isabelle Lessard</span></p>
+      <p class="entry-meta"><span class="num">Séance 03</span><time datetime="2026-09-22">Mardi 22 septembre</time><span class="format">En classe — intervention d'Isabelle Lessard</span></p>
       <h3>Changer le contexte plutôt que les convictions</h3>
       <p class="theme">Les nudges et l'économie comportementale : concevoir des interventions efficaces</p>
-      <ul class="tags"><li data-el="1">Bloc 2</li><li data-el="2">Vécu</li><li>Nudge</li><li>COM-B</li><li>EAST</li><li>Théorie de l'autodétermination</li></ul>
+      <ul class="tags"><li>Bloc 2</li><li>Vécu</li><li>Nudge</li><li>COM-B</li><li>EAST</li><li>Théorie de l'autodétermination</li></ul>
     </header>
     <div class="entry-body">
     <div class="moves">
@@ -364,15 +324,14 @@
       </figure>
     </div>
   </article>
-
   <!-- Séance 4 -->
   <article class="entry" id="s4" data-n="4" data-bloc="2" data-short="Marketing social">
     <div class="entry-main">
     <header class="entry-head">
-      <p class="entry-meta"><span class="num">Séance 04</span><time datetime="2026-09-29">Mardi 29 septembre</time><span class="format">En classe · intervention de Recyc-Québec</span></p>
+      <p class="entry-meta"><span class="num">Séance 04</span><time datetime="2026-09-29">Mardi 29 septembre</time><span class="format">En classe — intervention de Recyc-Québec</span></p>
       <h3>Le marketing social vend un comportement, pas un slogan</h3>
       <p class="theme">Le marketing social : comprendre et planifier le changement comportemental</p>
-      <ul class="tags"><li data-el="1">Bloc 2</li><li>Marketing social</li><li>Échange de valeur</li><li>Road Crew</li><li>Appels à la peur</li></ul>
+      <ul class="tags"><li>Bloc 2</li><li>Marketing social</li><li>Échange de valeur</li><li>Road Crew</li><li>Appels à la peur</li></ul>
     </header>
     <div class="entry-body">
     <div class="moves">
@@ -414,20 +373,19 @@
         <p class="source">Cours, séance 4, d'après <a href="#r-andreasen">Andreasen (2002)</a> et <a href="#r-french">French et Gordon (2020)</a>.</p>
       </figure>
       <aside class="note later reveal">
-        <p class="kicker">Relu plus tard · après la séance 13</p>
+        <p class="kicker">Relu plus tard — après la séance 13</p>
         <p>La limite « en aval » est devenue la critique la plus profonde de notre propre projet : distribuer des paniers répond aux conséquences de l'itinérance, pas à ses causes. Notre mur s'arrête d'ailleurs à la marche « voulu », puis « agi » au mieux : personne n'a mesuré « maintenu ».</p>
       </aside>
     </div>
   </article>
-
   <!-- Séance 5 -->
   <article class="entry" id="s5" data-n="5" data-bloc="2" data-short="Mission terrain">
     <div class="entry-main">
     <header class="entry-head">
-      <p class="entry-meta"><span class="num">Séance 05</span><span class="key">Moment clé</span><time datetime="2026-10-06">Mardi 6 octobre</time><span class="format">Travail autonome · diagnostic remis le 9 octobre</span></p>
+      <p class="entry-meta"><span class="num">Séance 05</span><span class="key">Moment clé</span><time datetime="2026-10-06">Mardi 6 octobre</time><span class="format">Travail autonome — diagnostic remis le 9 octobre</span></p>
       <h3>Mission terrain : nous avons d'abord interrogé les mauvaises personnes</h3>
       <p class="theme">Observer et diagnostiquer un comportement</p>
-      <ul class="tags"><li data-el="1">Bloc 2</li><li data-el="4">Nudge Challenge</li><li>Diagnostic COM-B</li><li>Biais de sélection</li></ul>
+      <ul class="tags"><li>Bloc 2</li><li>Nudge Challenge</li><li>Diagnostic COM-B</li><li>Biais de sélection</li></ul>
     </header>
     <div class="entry-body">
     <div class="moves">
@@ -441,7 +399,7 @@
         <h4>Examiner et relier <small>Pourquoi est-ce important ?</small></h4>
         <p>Les observations confirmaient le cours : des étudiants pressés, le téléphone à la main, devant des babillards saturés où aucune affiche ne se démarque. Une nouvelle association risquait d'y être invisible.</p>
         <p>Le COM-B a déplacé notre lecture. Le manque d'expérience n'était pas le frein principal : trois des sept répondants impliqués en étaient à leur première association. Le frein relevait plutôt de la <strong>capacité psychologique</strong> (ne pas savoir ce que l'engagement demande vraiment : 4 sur 7 auraient aimé savoir comment concilier études et implication) et de la <strong>motivation réflexive</strong>.</p>
-        <aside class="trace"><p class="eyebrow">Entretien B · question 6</p><blockquote>« Selon toi, quels seraient les freins et les barrières à l’entrée d’une association étudiante ? »</blockquote><p>Nicolas nous a répondu qu’on pouvait « simplement être membre et participer aux activités qui nous intéressent quand on est disponible ».</p><p>Son expérience nous a aidés à présenter l’engagement autrement. Elle ne pouvait pas nous dire combien d’étudiants avaient réellement une heure de libre.</p><a href="#r-etape1">Étape 1 · entrevue B, p. 12</a></aside>
+        <aside class="trace"><p class="eyebrow">Entretien B — question 6</p><blockquote>« Selon toi, quels seraient les freins et les barrières à l’entrée d’une association étudiante ? »</blockquote><p>Nicolas nous a répondu qu’on pouvait « simplement être membre et participer aux activités qui nous intéressent quand on est disponible ».</p><p>Son expérience nous a aidés à présenter l’engagement autrement. Elle ne pouvait pas nous dire combien d’étudiants avaient réellement une heure de libre.</p><a href="#r-etape1">Étape 1 — entrevue B, p. 12</a></aside>
       </section>
       <section class="move">
         <h4>Prendre du recul <small>Qu’est-ce qui échappe à ma première impression ?</small></h4>
@@ -457,7 +415,7 @@
     </div>
     <div class="extra">
       <aside class="note later reveal">
-        <p class="kicker">Relu plus tard · après le deuxième sondage</p>
+        <p class="kicker">Relu plus tard — après le deuxième sondage</p>
         <p>Nous avons ensuite sondé 15 étudiants <em>non</em> impliqués, notre vrai public. Le résultat a corrigé notre diagnostic plus qu'il ne l'a confirmé : le temps arrive loin devant (12 sur 15), et 13 sur 15 occupent un emploi. C'est une limite d'<em>opportunité</em>, que notre nudge ne peut pas lever. Notre première lecture restait juste pour une partie du public : 7 sur 15 jugent l'engagement trop lourd avant même de savoir ce qu'on leur demande. C'est ce temps <em>perçu</em> que nous avons visé. Quant à la peur de ne pas s'intégrer, que l'on pouvait croire importante, elle est presque absente.</p>
       </aside>
       <figure class="viz units reveal" data-bloc="2">
@@ -471,25 +429,24 @@
         <p class="source">Deuxième sondage de l'équipe, échantillon de convenance (Ermis et al., 2026). Résultats exploratoires, non généralisables.</p>
       </figure>
     </div>
-    <div class="wrap next-key"><a href="#s7"><span>Moment clé suivant</span>07 · La rétroaction →</a></div>
+    <div class="wrap next-key"><a href="#s7"><span>Moment clé suivant</span>07 — La rétroaction</a></div>
   </article>
-
   <!-- Séance 6 -->
   <article class="entry" id="s6" data-n="6" data-bloc="2" data-short="Design Sprint">
     <div class="entry-main">
     <header class="entry-head">
-      <p class="entry-meta"><span class="num">Séance 06</span><time datetime="2026-10-13">Mardi 13 octobre</time><span class="format">Travail autonome · prototype remis le 18 octobre</span></p>
+      <p class="entry-meta"><span class="num">Séance 06</span><time datetime="2026-10-13">Mardi 13 octobre</time><span class="format">Travail autonome — prototype remis le 18 octobre</span></p>
       <h3>Design Sprint : choisir entre trois idées</h3>
       <p class="theme">Concevoir et prototyper une intervention</p>
-      <ul class="tags"><li data-el="1">Bloc 2</li><li data-el="4">Nudge Challenge</li><li>Pied dans la porte</li><li>Norme descriptive</li><li>Prototype</li></ul>
+      <ul class="tags"><li>Bloc 2</li><li>Nudge Challenge</li><li>Pied dans la porte</li><li>Norme descriptive</li><li>Prototype</li></ul>
     </header>
     <div class="entry-body">
     <div class="moves">
       <section class="move">
         <h4>Décrire <small>Qu'est-ce qui m'a marquée ?</small></h4>
-        <aside class="trace" id="documents"><p class="eyebrow">Nudge Challenge · documents d’équipe</p>
-        <a href="media/nudge-etape-1.pdf">09 oct. · Explorer — le diagnostic (PDF, 7 pages) ↗</a>
-        <a href="media/nudge-etape-2.pdf">18 oct. · Imaginer — le prototype et le storyboard (PDF, 9 pages) ↗</a>
+        <aside class="trace" id="documents"><p class="eyebrow">Nudge Challenge — documents d’équipe</p>
+        <a href="media/nudge-etape-1.pdf">09 oct. — Explorer — le diagnostic (PDF, 7 pages)</a>
+        <a href="media/nudge-etape-2.pdf">18 oct. — Imaginer — le prototype et le storyboard (PDF, 9 pages)</a>
         <p>Extraits des deux remises. Le diagnostic se termine sur deux objectifs. Dès la première page de l’étape 2, on en a retenu un. Pourtant, dans le parcours proposé à la page 9, l’inscription reste facultative.</p></aside>        <p>Nous avons comparé trois pistes : un kiosque de collecte de dons, un atelier de participation et un mur participatif baptisé « Chaque geste compte ». Nos critères : le lien avec le diagnostic, l'effet sur le frein prioritaire (le temps perçu), la simplicité, l'acceptabilité et la faisabilité.</p>
         <p>La collecte obligeait à revenir avec des vêtements. L’atelier demandait dix à quinze minutes sur place. Avec le mur, quelques secondes suffisaient pour écrire une idée. C’est ce qui nous a décidés <a href="#r-etape2">(étape 2, p. 4)</a>.</p>
       </section>
@@ -511,21 +468,19 @@
       <section class="move learn">
         <h4>Ce que je retiens <small>Et maintenant ?</small></h4>
         <p class="practice">Pour mon prochain prototype, je ferai parcourir la maquette à une personne sans lui expliquer ce que j’attends d’elle.</p>
-
       </section>
     </div>
     </div>
     </div>
   </article>
-
   <!-- Séance 7 -->
   <article class="entry" id="s7" data-n="7" data-bloc="2" data-short="La rétroaction">
     <div class="entry-main">
     <header class="entry-head">
-      <p class="entry-meta"><span class="num">Séance 07</span><span class="key">Moment clé</span><time datetime="2026-10-20">Mardi 20 octobre</time><span class="format">En classe · pitch de 5 minutes et rétroaction</span></p>
+      <p class="entry-meta"><span class="num">Séance 07</span><span class="key">Moment clé</span><time datetime="2026-10-20">Mardi 20 octobre</time><span class="format">En classe — pitch de 5 minutes et rétroaction</span></p>
       <h3>La rétroaction qui a tout inversé</h3>
       <p class="theme">Atelier de rétroaction : présentation des prototypes et amélioration des interventions</p>
-      <ul class="tags"><li data-el="1">Bloc 2</li><li data-el="4">Nudge Challenge</li><li>Comportement cible</li><li>Intention et action</li></ul>
+      <ul class="tags"><li>Bloc 2</li><li>Nudge Challenge</li><li>Comportement cible</li><li>Intention et action</li></ul>
     </header>
     <div class="entry-body">
     <div class="moves">
@@ -554,10 +509,14 @@
     </div>
     </div>
     <div class="extra">
-      <figure class="wall-demo" data-stage="3" data-bloc="2">
+      <figure class="wall-demo" data-version="2" data-bloc="2">
         <div class="wall-stage">
-          <figcaption class="eyebrow">Simulation · prénoms fictifs · du mur d'intentions au mur d'inscriptions</figcaption>
-          <div class="wall" aria-hidden="true">
+          <figcaption class="eyebrow">Simulation — prénoms fictifs — du mur d'intentions au mur d'inscriptions</figcaption>
+          <div class="wall-choice" role="group" aria-label="Comparer les deux versions du mur">
+            <button type="button" aria-pressed="false" data-version="1">Intentions</button>
+            <button type="button" aria-pressed="true" data-version="2">Inscriptions</button>
+          </div>
+          <div class="wall">
             <div class="wall-head"><b>Chaque geste compte</b><span class="qr"></span></div>
             <ul class="postits v1">
               <li style="--r:-4deg">Je pourrais donner des vêtements chauds</li>
@@ -573,7 +532,7 @@
               <li style="--r:-4deg"><b>Yacine</b>Je m'inscris pour une cause qui compte</li>
               <li style="--r:2deg"><b>Amélie</b>Je m'inscris pour développer mes compétences</li>
             </ul>
-            <div class="stamp">2 comportements<br>distincts</div>
+
           </div>
           <ol class="wall-steps">
             <li class="s1"><b>Version 1</b>Un mur d'intentions : on écrit un geste qu'on « serait prêt » à faire. Aucune inscription requise, on peut participer sans jamais venir.</li>
@@ -589,9 +548,8 @@
         <p>De 20 à 45. Avec notre mur, j’ai compris comment la présence des autres pouvait rassurer quelqu’un qui hésite à s’inscrire. Pourtant, quand un site m’indique combien de personnes ont le même article dans leur panier, je me sens pressée. C’est cette ressemblance qui me fait encore hésiter. Même pour une cause qui me tient à cœur, un nudge peut devenir une façon de manipuler.</p>
       </figure>
     </div>
-    <div class="wrap next-key"><a href="#s11"><span>Moment clé suivant</span>11 · Les publicités →</a></div>
+    <div class="wrap next-key"><a href="#s11"><span>Moment clé suivant</span>11 — Les publicités</a></div>
   </article>
-
   <!-- Séance 8 -->
   <article class="entry short" id="s8" data-n="8" data-bloc="0" data-short="Semaine de lecture">
     <div class="entry-main">
@@ -614,26 +572,23 @@
     </div>
     </div>
   </article>
-
   <!-- ============================== BLOC 3 ============================== -->
-  <header class="opener" data-bloc="3" data-theme="b3">
-    <span class="opener-num" aria-hidden="true">3</span>
+  <header class="opener" data-bloc="3">
     <div class="opener-in wrap">
-      <p class="eyebrow">Bloc 3 · Séances 9 à 12</p>
-      <h3 class="display" data-split>Comment les organisations peuvent-elles créer un impact positif ?</h3>
+      <p class="eyebrow">Bloc 3 — Séances 9 à 12</p>
+      <h3 class="display">Comment les organisations peuvent-elles créer un impact positif ?</h3>
         <p class="opener-text">Un emballage vert, un logo, un compteur qui monte… Qu’est-ce qui me donne confiance assez vite pour que j’oublie de demander une preuve ?</p>
-      <div class="opener-keys"><strong>Moments clés</strong><a href="#s11"><small>11</small> Ce que la publicité me laisse croire <span aria-hidden="true">↘</span></a><a href="#s12"><small>12</small> Qui profite de mon attention ? <span aria-hidden="true">↘</span></a></div>
+      <div class="opener-keys"><strong>Moments clés</strong><a href="#s11"><small>11</small> Ce que la publicité me laisse croire </a><a href="#s12"><small>12</small> Qui profite de mon attention ? </a></div>
     </div>
   </header>
-
   <!-- Séance 9 -->
   <article class="entry" id="s9" data-n="9" data-bloc="3" data-short="Mesurer l'impact">
     <div class="entry-main">
     <header class="entry-head">
-      <p class="entry-meta"><span class="num">Séance 09</span><time datetime="2026-11-03">Mardi 3 novembre</time><span class="format">En ligne · coaching · capsule remise le 2 novembre</span></p>
+      <p class="entry-meta"><span class="num">Séance 09</span><time datetime="2026-11-03">Mardi 3 novembre</time><span class="format">En ligne — coaching — capsule remise le 2 novembre</span></p>
       <h3>Mesurer l'impact : ce que notre capsule ne prouve pas</h3>
       <p class="theme">Mesurer l'impact d'une intervention et communiquer les résultats</p>
-      <ul class="tags"><li data-el="1">Bloc 3</li><li data-el="4">Nudge Challenge</li><li>Mesure</li><li>Test A/B</li><li>Indicateurs</li></ul>
+      <ul class="tags"><li>Bloc 3</li><li>Nudge Challenge</li><li>Mesure</li><li>Test A/B</li><li>Indicateurs</li></ul>
     </header>
     <div class="entry-body">
     <div class="moves">
@@ -654,9 +609,8 @@
       <section class="move learn">
         <h4>Ce que je retiens <small>Et maintenant ?</small></h4>
         <p class="practice">Dans une présentation à un client, j’indiquerais « simulation » dès la première image et je réserverais les résultats aux observations de terrain.</p>
-
         <aside class="note later reveal">
-          <p class="kicker">Relu plus tard · après le rapport final</p>
+          <p class="kicker">Relu plus tard — après le rapport final</p>
           <p>Notre rapport a finalement retenu comme indicateur principal le taux de présence parmi les inscrits. Il mesure la qualité des inscriptions, pas l'effet du mur : un mur qui n'attire presque personne peut afficher un excellent taux de présence. Les deux chiffres sont utiles, mais un seul répond à la question « le nudge a-t-il fonctionné ? ».</p>
         </aside>
       </section>
@@ -681,15 +635,14 @@
       </div>
     </div>
   </article>
-
   <!-- Séance 10 -->
   <article class="entry" id="s10" data-n="10" data-bloc="3" data-short="B Corp et authenticité">
     <div class="entry-main">
     <header class="entry-head">
-      <p class="entry-meta"><span class="num">Séance 10</span><time datetime="2026-11-10">Mardi 10 novembre</time><span class="format">En classe · intervention de Canidé</span></p>
+      <p class="entry-meta"><span class="num">Séance 10</span><time datetime="2026-11-10">Mardi 10 novembre</time><span class="format">En classe — intervention de Canidé</span></p>
       <h3>L'authenticité se juge dans les actes</h3>
       <p class="theme">Entreprises à impact, entreprises sociales et certification B Corp</p>
-      <ul class="tags"><li data-el="1">Bloc 3</li><li>Authenticité</li><li>Pertinence</li><li>B Corp</li><li>Société à mission</li></ul>
+      <ul class="tags"><li>Bloc 3</li><li>Authenticité</li><li>Pertinence</li><li>B Corp</li><li>Société à mission</li></ul>
     </header>
     <div class="entry-body">
     <div class="moves">
@@ -712,7 +665,6 @@
       <section class="move learn">
         <h4>Ce que je retiens <small>Et maintenant ?</small></h4>
         <p class="practice">Si une entreprise certifiée me demandait de promouvoir un produit, je préciserais ce que la certification couvre avant de placer le logo sur l’emballage.</p>
-
       </section>
     </div>
     </div>
@@ -730,22 +682,20 @@
       </figure>
     </div>
   </article>
-
   <!-- Séance 11 -->
   <article class="entry" id="s11" data-n="11" data-bloc="3" data-short="Écoblanchiment">
     <div class="entry-main">
     <header class="entry-head">
-      <p class="entry-meta"><span class="num">Séance 11</span><span class="key">Moment clé</span><time datetime="2026-11-17">Mardi 17 novembre</time><span class="format">En classe · atelier sur l'écoblanchiment</span></p>
+      <p class="entry-meta"><span class="num">Séance 11</span><span class="key">Moment clé</span><time datetime="2026-11-17">Mardi 17 novembre</time><span class="format">En classe — atelier sur l'écoblanchiment</span></p>
       <h3>Quand la promesse dépasse la preuve</h3>
       <p class="theme">Publicité responsable, influence, IA et écoblanchiment : communiquer avec crédibilité</p>
-      <ul class="tags"><li data-el="1">Bloc 3</li><li data-el="2">Actualité et vécu</li><li>Loi C-59</li><li>Écoblanchiment</li><li>Persuasion</li></ul>
+      <ul class="tags"><li>Bloc 3</li><li>Actualité et vécu</li><li>Loi C-59</li><li>Écoblanchiment</li><li>Persuasion</li></ul>
     </header>
     <div class="entry-body">
     <div class="moves">
       <section class="move">
         <h4>Décrire <small>Qu'est-ce qui m'a marquée ?</small></h4>
         <p>L’<a href="#r-atelier">atelier sur l’écoblanchiment</a> proposait quinze publicités. On avait dix minutes pour en examiner une en équipe. J’en reprends <a href="#publicites">trois ici</a> en séparant ce qui attire mon regard de ce que je demanderais à la marque avant publication.</p>
-
       </section>
       <section class="move">
         <h4>Examiner et relier <small>Pourquoi est-ce important ?</small></h4>
@@ -756,7 +706,7 @@
       <section class="move">
         <h4>Prendre du recul <small>Qu’est-ce qui échappe à ma première impression ?</small></h4>
         <p>La loi juge la <em>véracité</em> d'une allégation. Mais une publicité parfaitement vraie peut encore pousser à surconsommer. Équiterre <span class="cite">(<a href="#r-equiterre">2025</a>)</span> propose d'encadrer les messages publicitaires pour tendre vers une sobriété collective : la question n'est pas seulement « est-ce exact ? » mais « quel comportement cette publicité rend-elle normal ? ».</p>
-        <div class="note life"><p class="kicker">Lien avec mon vécu · mon exercice 1</p><p>Dans mon relevé de septembre, j'ai écrit que le legging (80,43 $) était « vraiment par influence puisque je l'ai vu sur TikTok ». C’est ce qui me dérange quand je relis mon exercice. Je peux très bien reconnaître une promesse exagérée et quand même avoir envie du legging parce que je l’ai vu porté. Est-ce que je voudrais utiliser ce même réflexe pour vendre un troisième vêtement ?</p></div>
+        <div class="note life"><p class="kicker">Lien avec mon vécu — mon exercice 1</p><p>Dans mon relevé de septembre, j'ai écrit que le legging (80,43 $) était « vraiment par influence puisque je l'ai vu sur TikTok ». C’est ce qui me dérange quand je relis mon exercice. Je peux très bien reconnaître une promesse exagérée et quand même avoir envie du legging parce que je l’ai vu porté. Est-ce que je voudrais utiliser ce même réflexe pour vendre un troisième vêtement ?</p></div>
         <p>Et je dois appliquer cette exigence à moi-même. Si je critique la preuve sociale chez une marque, je dois accepter qu'on la critique dans notre mur. La différence ne peut tenir qu'à deux de mes trois tests de la <a href="#s3">séance 3</a> : pourrait-on expliquer le dispositif ouvertement, et à qui profite-t-il d'abord ?</p>
       </section>
       <section class="move learn">
@@ -769,11 +719,11 @@
     </div>
     <div class="extra">
       <section id="publicites" aria-label="Trois cas de l’atelier">
-        <h4 class="eyebrow">Écoblanchiment · trois visuels de l’<a href="#r-atelier">atelier de la séance 11</a></h4>
+        <h4 class="eyebrow">Écoblanchiment — trois visuels de l’<a href="#r-atelier">atelier de la séance 11</a></h4>
         <div class="ads">
-        <figure><a href="media/shell.jpg"><img src="media/shell.jpg" width="1019" height="574" alt="Shell annonce Drive carbon neutral sur un panneau où la route débouche sur une forêt." loading="lazy"></a><figcaption><strong>02 · Shell</strong>La forêt prolonge la route. En un coup d’œil, je pourrais croire que le carburant a changé. Je retirerais « carbon neutral » tant que la marque ne distingue pas les émissions évitées de celles qu’elle compense.</figcaption></figure>
-        <figure><a href="media/fiji.jpg"><img src="media/fiji.jpg" width="674" height="1185" alt="Une tige verte enlace la bouteille Fiji sous la promesse carbon negative." loading="lazy"></a><figcaption><strong>08 · Fiji Water</strong>La plante qui enlace la bouteille donne l’impression qu’acheter de l’eau protège la nature. Avant de publier, je demanderais un bilan qui inclut la bouteille, le transport et les compensations. Je retirerais cette promesse globale.</figcaption></figure>
-        <figure><a href="media/hm.jpg"><img src="media/hm.jpg" width="877" height="1185" alt="Étiquette verte H&amp;M Conscious et pastille 3 pour 2." loading="lazy"></a><figcaption><strong>11 · H&amp;M</strong>Le « 3 pour 2 » prend plus de place que la mention du coton biologique. Le vert relie les deux et peut me donner une bonne raison d’en prendre trois. Je garderais la composition vérifiée et j’enlèverais la prime au volume. C’est le risque d’<a href="#s2">effet rebond</a>.</figcaption></figure>
+        <figure><a href="media/shell.jpg"><img src="media/shell.jpg" width="1019" height="574" alt="Shell annonce Drive carbon neutral sur un panneau où la route débouche sur une forêt." loading="lazy"></a><figcaption><strong>02 — Shell</strong>La forêt prolonge la route. En un coup d’œil, je pourrais croire que le carburant a changé. Je retirerais « carbon neutral » tant que la marque ne distingue pas les émissions évitées de celles qu’elle compense.</figcaption></figure>
+        <figure><a href="media/fiji.jpg"><img src="media/fiji.jpg" width="674" height="1185" alt="Une tige verte enlace la bouteille Fiji sous la promesse carbon negative." loading="lazy"></a><figcaption><strong>08 — Fiji Water</strong>La plante qui enlace la bouteille donne l’impression qu’acheter de l’eau protège la nature. Avant de publier, je demanderais un bilan qui inclut la bouteille, le transport et les compensations. Je retirerais cette promesse globale.</figcaption></figure>
+        <figure><a href="media/hm.jpg"><img src="media/hm.jpg" width="877" height="1185" alt="Étiquette verte H&amp;M Conscious et pastille 3 pour 2." loading="lazy"></a><figcaption><strong>11 — H&amp;M</strong>Le « 3 pour 2 » prend plus de place que la mention du coton biologique. Le vert relie les deux et peut me donner une bonne raison d’en prendre trois. Je garderais la composition vérifiée et j’enlèverais la prime au volume. C’est le risque d’<a href="#s2">effet rebond</a>.</figcaption></figure>
         </div>
       </section>      <div class="viz-row">
         <figure class="viz figure-big reveal" data-bloc="3"><b>10,3 Mt</b><span>de CO₂e attribuées aux ventes suscitées par la publicité au Québec en 2023 (<a href="#r-masse">Masse Critique, 2024</a>).</span></figure>
@@ -782,17 +732,16 @@
       </div>
         <p class="read reveal">Les 10,3 millions de tonnes m’interpellent parce que, dans une campagne, j’aurais commencé par compter ce que coûte la production du message. <a href="#r-masse">Masse Critique (p. 3 et 7)</a> estime surtout les émissions des achats supplémentaires. La comparaison à 12,2 % mêle une empreinte de référence de 2018 et des ventes de 2023. Je retiens la question à poser sur les volumes, avec prudence sur le chiffre.</p>
     </div>
-    <div class="wrap next-key"><a href="#s12"><span>Moment clé suivant</span>12 · MrBeast →</a></div>
+    <div class="wrap next-key"><a href="#s12"><span>Moment clé suivant</span>12 — MrBeast</a></div>
   </article>
-
   <!-- Séance 12 : VOIX PUBLIQUE -->
   <article class="entry" id="s12" data-n="12" data-bloc="3" data-short="MrBeast et #TeamSeas">
     <div class="entry-main">
     <header class="entry-head">
-      <p class="entry-meta"><span class="num">Séance 12</span><span class="key">Moment clé</span><time datetime="2026-11-24">Mardi 24 novembre</time><span class="format">Asynchrone · capsules et lectures</span></p>
+      <p class="entry-meta"><span class="num">Séance 12</span><span class="key">Moment clé</span><time datetime="2026-11-24">Mardi 24 novembre</time><span class="format">Asynchrone — capsules et lectures</span></p>
       <h3>MrBeast et #TeamSeas : la générosité comme contenu</h3>
       <p class="theme">Activisme de marque, influenceurs et mobilisation citoyenne</p>
-      <ul class="tags"><li data-el="1">Bloc 3</li><li data-el="3">Voix publique</li><li data-el="2">Actualité</li><li>Authenticité</li><li>Woke washing</li></ul>
+      <ul class="tags"><li>Bloc 3</li><li>Voix publique</li><li>Actualité</li><li>Authenticité</li><li>Woke washing</li></ul>
     </header>
     <div class="entry-body">
     <div class="extra">
@@ -826,7 +775,7 @@
         <p>C’est la vidéo des <a href="#r-wells">100 puits en Afrique</a> qui me fait le plus réfléchir. Est-ce qu’il aurait fait construire ces puits sans caméra ? J’en doute, puisque son modèle économique repose sur ses vidéos. Je ne peux pas connaître ses intentions. Ce qui me dérange le plus, c’est de voir les difficultés de personnes vulnérables devenir un divertissement pour des spectateurs comme moi.</p>
         <p>Surtout, ramasser des déchets agit <em>en aval</em> : cela ne réduit pas la production de plastique, qui se décide <em>en amont</em> (<a href="#s4">séance 4</a>). Et un don de 5 $ peut fonctionner comme un crédit moral (<a href="#s2">séance 2</a>) : on a « fait sa part », sans rien changer à sa consommation.</p>
         <aside class="note later reveal">
-          <p class="kicker">Relu plus tard · après la séance 14</p>
+          <p class="kicker">Relu plus tard — après la séance 14</p>
           <p>Avec la grille « mesuré, déclaré, supposé », les 34 millions de livres deviennent un chiffre <em>déclaré</em> : c'est la campagne qui l'annonce, puis un média spécialisé qui le relaie. Le site décrit une vérification indépendante. Je n’ai pas le rapport de contrôle qui permettrait de refaire le calcul. Pour #TeamTrees, au moins, c'est le partenaire qui atteste : l'Arbor Day Foundation a confirmé en 2022 que les 20 millions d'arbres étaient plantés <span class="cite">(<a href="#r-arbor">Arbor Day Foundation, 2022</a>)</span>.</p>
         </aside>
       </section>
@@ -846,7 +795,6 @@
         <p>Le nombre au centre, puis le trophée à côté des deux créateurs. Tout me pousse à lire les 34 080 191 livres comme leur victoire. Il faut descendre dans la FAQ pour apprendre que les deux organismes se partagent les fonds à parts égales et que leur versement dépend de la vérification du poids retiré.</p>
         <p>Le mot « Verified » me rassure. Je voudrais tout de même lire le détail des pesées avant de reprendre ce chiffre au nom d’une marque.</p></figcaption>
       </figure>
-
       <figure class="viz stance reveal" style="--pos:48">
         <figcaption>Où j'en suis à la fin du bloc 3</figcaption>
         <div class="track"><span class="dot"></span></div>
@@ -854,28 +802,25 @@
         <p>De 45 à 48. J’ai perdu une partie de ma confiance envers les marques. Mais je vois aussi comment une campagne comme #TeamSeas peut mobiliser des gens. C’est pour ça que mon avis a si peu bougé. Je peux croire à l’utilité du nettoyage et garder mes réserves sur la façon dont on me le présente.</p>
       </figure>
     </div>
-    <div class="wrap next-key"><a href="#s13"><span>Moment clé suivant</span>13 · Le prototype →</a></div>
+    <div class="wrap next-key"><a href="#s13"><span>Moment clé suivant</span>13 — Le prototype</a></div>
   </article>
-
   <!-- ============================== BLOC 4 ============================== -->
-  <header class="opener" data-bloc="4" data-theme="b4">
-    <span class="opener-num" aria-hidden="true">4</span>
+  <header class="opener" data-bloc="4">
     <div class="opener-in wrap">
-      <p class="eyebrow">Bloc 4 · Séances 13 à 15</p>
-      <h3 class="display" data-split>Imaginer le marketing à impact social de demain</h3>
+      <p class="eyebrow">Bloc 4 — Séances 13 à 15</p>
+      <h3 class="display">Imaginer le marketing à impact social de demain</h3>
         <p class="opener-text">Notre équipe a présenté le mur en classe. Pour en tirer quelque chose, il a fallu que je sois aussi exigeante avec notre travail qu’avec les campagnes des autres.</p>
-      <div class="opener-keys"><strong>Moments clés</strong><a href="#s13"><small>13</small> Ce que le bac alimentaire m’a fait voir <span aria-hidden="true">↘</span></a><a href="#s14"><small>14</small> Est-ce que j’ai vraiment changé ? <span aria-hidden="true">↘</span></a></div>
+      <div class="opener-keys"><strong>Moments clés</strong><a href="#s13"><small>13</small> Ce que le bac alimentaire m’a fait voir </a><a href="#s14"><small>14</small> Est-ce que j’ai vraiment changé ? </a></div>
     </div>
   </header>
-
   <!-- Séance 13 : NUDGE CHALLENGE -->
   <article class="entry" id="s13" data-n="13" data-bloc="4" data-short="Nudge Challenge">
     <div class="entry-main">
     <header class="entry-head">
-      <p class="entry-meta"><span class="num">Séance 13</span><span class="key">Moment clé</span><time datetime="2026-12-01">Mardi 1er décembre</time><span class="format">En classe · présentations finales</span></p>
+      <p class="entry-meta"><span class="num">Séance 13</span><span class="key">Moment clé</span><time datetime="2026-12-01">Mardi 1er décembre</time><span class="format">En classe — présentations finales</span></p>
       <h3>« Chaque geste compte » : défendre, puis critiquer notre nudge</h3>
-      <p class="theme">Nudge Challenge 2026 · Engagement citoyen · Présentation finale</p>
-      <ul class="tags"><li data-el="1">Bloc 4</li><li data-el="4">Nudge Challenge</li><li>COM-B</li><li>Théorie de l'autodétermination</li><li>Éthique</li></ul>
+      <p class="theme">Nudge Challenge 2026 — Engagement citoyen — Présentation finale</p>
+      <ul class="tags"><li>Bloc 4</li><li>Nudge Challenge</li><li>COM-B</li><li>Théorie de l'autodétermination</li><li>Éthique</li></ul>
     </header>
     <div class="entry-body">
     <div class="extra">
@@ -948,17 +893,16 @@
         </figure>
       </div>
     </div>
-    <div class="wrap next-key"><a href="#s14"><span>Moment clé suivant</span>14 · Mes habitudes →</a></div>
+    <div class="wrap next-key"><a href="#s14"><span>Moment clé suivant</span>14 — Mes habitudes</a></div>
   </article>
-
   <!-- Séance 14 -->
   <article class="entry" id="s14" data-n="14" data-bloc="4" data-short="Mesuré, déclaré, supposé">
     <div class="entry-main">
     <header class="entry-head">
-      <p class="entry-meta"><span class="num">Séance 14</span><span class="key">Moment clé</span><time datetime="2026-12-08">Mardi 8 décembre</time><span class="format">Asynchrone · rapport final remis le jour même</span></p>
+      <p class="entry-meta"><span class="num">Séance 14</span><span class="key">Moment clé</span><time datetime="2026-12-08">Mardi 8 décembre</time><span class="format">Asynchrone — rapport final remis le jour même</span></p>
       <h3>Distinguer ce qui est mesuré, déclaré et supposé</h3>
       <p class="theme">Rétroaction et préparation du journal de bord</p>
-      <ul class="tags"><li data-el="1">Bloc 4</li><li data-el="4">Nudge Challenge</li><li data-el="2">Vécu</li><li>Réflexivité</li></ul>
+      <ul class="tags"><li>Bloc 4</li><li>Nudge Challenge</li><li>Vécu</li><li>Réflexivité</li></ul>
     </header>
     <div class="entry-body">
     <div class="moves">
@@ -984,17 +928,16 @@
     </div>
     </div>
     </div>
-    <div class="wrap next-key"><a href="#positif"><span>Fin du parcours</span>La synthèse finale →</a></div>
+    <div class="wrap next-key"><a href="#positif"><span>Fin du parcours</span>La synthèse finale</a></div>
   </article>
-
   <!-- Séance 15 -->
   <article class="entry short" id="s15" data-n="15" data-bloc="4" data-short="Bilan">
     <div class="entry-main">
     <header class="entry-head">
-      <p class="entry-meta"><span class="num">Séance 15</span><time datetime="2026-12-15">Mardi 15 décembre</time><span class="format">Bilan du cours · le jour de la remise de ce journal</span></p>
+      <p class="entry-meta"><span class="num">Séance 15</span><time datetime="2026-12-15">Mardi 15 décembre</time><span class="format">Bilan du cours — le jour de la remise de ce journal</span></p>
       <h3>Bilan : relire septembre en décembre</h3>
       <p class="theme">Bilan du cours et réflexion individuelle</p>
-      <ul class="tags"><li data-el="1">Bloc 4</li><li data-el="5">Synthèse</li></ul>
+      <ul class="tags"><li>Bloc 4</li><li>Synthèse</li></ul>
     </header>
     <div class="entry-body">
     <div class="moves">
@@ -1002,27 +945,23 @@
         <h4>Vers ma réponse <small>Ce que les quinze séances me permettent de dire</small></h4>
         <p>La dernière séance a lieu le jour où je remets ce journal : je ne peux donc pas en rendre compte. Cette entrée sert de passage vers ma réponse.</p>
         <p>Je termine avec quatre cas. Celui que je connais le mieux, notre mur, est aussi celui pour lequel j’ai le moins de résultats à montrer.</p>
-        <p><a href="#positif"><strong>Lire ma réponse →</strong></a></p>
+        <p><a href="#positif"><strong>Lire ma réponse</strong></a></p>
       </section>
     </div>
     </div>
     </div>
   </article>
 </section>
-
 <!-- ======================================================================
      3. LE MARKETING PEUT-IL AVOIR UN IMPACT POSITIF ?
      ====================================================================== -->
-<section class="chapter" id="positif" data-theme="paper" aria-labelledby="positif-titre">
+<section class="chapter" id="positif" aria-labelledby="positif-titre">
   <header class="chapter-open wrap">
-    <span class="mega" aria-hidden="true">03</span>
-    <p class="eyebrow">Chapitre 3 · Synthèse</p>
-    <h2 class="display" id="positif-titre" data-split>Le marketing peut-il avoir un impact positif sur la société ?</h2>
+    <h2 class="display" id="positif-titre">Le marketing peut-il avoir un impact positif sur la société ?</h2>
     <p class="chapter-lede">D'abord un tableau qui reprend chaque notion de la session et l'effet que j'en retiens. Ensuite, ma réponse argumentée.</p>
   </header>
-
   <div class="wrap">
-    <h3 class="h-sec">3.1 Les notions de la session, une par une</h3>
+    <h3 class="h-sec">Les notions de la session, une par une</h3>
     <div class="filters" data-for="#notions" role="group" aria-label="Filtrer le tableau">
       <button type="button" data-filter="all" aria-pressed="true">Toutes</button>
       <button type="button" data-filter="plus" aria-pressed="false">Plutôt positif</button>
@@ -1035,13 +974,13 @@
         <tr data-verdict="both"><td>Démarketing</td><td>Chercher à réduire une demande, de façon générale, sélective ou apparente.</td><td><span class="verdict both">Les deux</span><small><a href="#s1">Séance 1</a></small></td><td>Positif quand il s'accompagne d'un vrai sacrifice et d'une baisse mesurée. Négatif quand il n'est qu'« apparent » et sert à créer de la rareté ou du désir.</td></tr>
         <tr data-verdict="plus"><td>Sobriété et réparation</td><td>Éviter, reporter ou remplacer un achat ; prolonger la durée de vie des biens.</td><td><span class="verdict plus">Positif</span><small><a href="#s2">Séance 2</a></small></td><td>Le seul levier qui réduit directement les volumes. Sa limite : il reste très sélectif dès qu'il touche au confort ou à la mobilité.</td></tr>
         <tr data-verdict="both"><td>Seconde main et circularité</td><td>Revendre, racheter, reprendre des produits usagés.</td><td><span class="verdict both">Les deux</span><small><a href="#s2">Séance 2</a></small></td><td>Positif seulement si l'achat usagé remplace un achat neuf. Sinon, il accélère la rotation et nourrit l'effet rebond.</td></tr>
-        <tr data-verdict="minus"><td>Effet rebond</td><td>Un gain d'efficacité ou d'économie repris par une hausse des volumes.</td><td><span class="verdict minus">Négatif</span><small><a href="#s2">Séance 2</a> · <a href="#s10">10</a></small></td><td>Il annule une partie des progrès « par produit ». C'est le piège commun au consommateur et à l'entreprise responsable.</td></tr>
+        <tr data-verdict="minus"><td>Effet rebond</td><td>Un gain d'efficacité ou d'économie repris par une hausse des volumes.</td><td><span class="verdict minus">Négatif</span><small><a href="#s2">Séance 2</a> — <a href="#s10">10</a></small></td><td>Il annule une partie des progrès « par produit ». C'est le piège commun au consommateur et à l'entreprise responsable.</td></tr>
         <tr data-verdict="minus"><td>Culpabilisation et éco-fatigue</td><td>Multiplier les leçons de morale et les messages alarmistes.</td><td><span class="verdict minus">Négatif</span><small><a href="#s2">Séance 2</a></small></td><td>Plus de pression, moins de contrôle perçu, moins d'action. 42,4 % se sentent déjà impuissants.</td></tr>
-        <tr data-verdict="both"><td>Nudge</td><td>Modifier l'architecture de choix sans interdire ni changer fortement les prix.</td><td><span class="verdict both">Les deux</span><small><a href="#s3">Séance 3</a> · <a href="#s13">13</a></small></td><td>Utile quand la barrière est contextuelle et que le nudge reste transparent, refusable et au service de la personne. Mais l'effet moyen est modeste, et incertain une fois corrigé le biais de publication <a href="#r-maier">(Maier et al., 2022)</a>.</td></tr>
+        <tr data-verdict="both"><td>Nudge</td><td>Modifier l'architecture de choix sans interdire ni changer fortement les prix.</td><td><span class="verdict both">Les deux</span><small><a href="#s3">Séance 3</a> — <a href="#s13">13</a></small></td><td>Utile quand la barrière est contextuelle et que le nudge reste transparent, refusable et au service de la personne. Mais l'effet moyen est modeste, et incertain une fois corrigé le biais de publication <a href="#r-maier">(Maier et al., 2022)</a>.</td></tr>
         <tr data-verdict="minus"><td>Interfaces trompeuses</td><td>Des « dark patterns » qui poussent vers un choix profitable surtout à l'organisation.</td><td><span class="verdict minus">Négatif</span><small><a href="#s3">Séance 3</a></small></td><td>Mêmes techniques que le nudge, intention inverse. Refuser y demande plus d'effort qu'accepter.</td></tr>
         <tr data-verdict="plus"><td>Marketing social</td><td>Appliquer la démarche marketing à un changement volontaire et utile.</td><td><span class="verdict plus">Positif</span><small><a href="#s4">Séance 4</a></small></td><td>Road Crew montre qu'on peut rendre l'option sûre plus désirable. Limite : il agit surtout en aval, sur les personnes.</td></tr>
         <tr data-verdict="both"><td>Appels à la peur, shockvertising</td><td>Rendre un risque concret par une émotion forte.</td><td><span class="verdict both">Les deux</span><small><a href="#s4">Séance 4</a></small></td><td>Effet modeste, et seulement si l'action proposée est claire et réalisable. Sinon : déni, honte ou rejet.</td></tr>
-        <tr data-verdict="both"><td>Preuve sociale et persuasion</td><td>Montrer ce que font les autres ; jouer sur la cohérence, la rareté, l'autorité.</td><td><span class="verdict both">Les deux</span><small><a href="#s7">Séance 7</a> · <a href="#s11">11</a></small></td><td>Outil à double usage. Notre mur s'en sert. La différence tient à la vérité de l'information montrée et à qui en profite.</td></tr>
+        <tr data-verdict="both"><td>Preuve sociale et persuasion</td><td>Montrer ce que font les autres ; jouer sur la cohérence, la rareté, l'autorité.</td><td><span class="verdict both">Les deux</span><small><a href="#s7">Séance 7</a> — <a href="#s11">11</a></small></td><td>Outil à double usage. Notre mur s'en sert. La différence tient à la vérité de l'information montrée et à qui en profite.</td></tr>
         <tr data-verdict="both"><td>Certification B Corp</td><td>Évaluation d'une entreprise par rapport au référentiel de B Lab, avec audit externe.</td><td><span class="verdict both">Les deux</span><small><a href="#s10">Séance 10</a></small></td><td>Structure la démarche et donne un signal externe. Mais un logo dit peu de chose sur l'effet net d'un produit ou sur les volumes vendus.</td></tr>
         <tr data-verdict="minus"><td>Écoblanchiment</td><td>Une allégation environnementale fausse, vague ou plus large que la preuve.</td><td><span class="verdict minus">Négatif</span><small><a href="#s11">Séance 11</a></small></td><td>Trompe le public et décrédibilise les entreprises sincères. Encadré par la loi C-59 en 2024, puis assoupli en 2026 pour les allégations sur l'entreprise (C-15).</td></tr>
         <tr data-verdict="both"><td>Publicité</td><td>Influencer des choix, des préférences et des normes à grande échelle.</td><td><span class="verdict both">Les deux</span><small><a href="#s11">Séance 11</a></small></td><td>Elle peut rendre la réparation visible. Mais elle rend aussi normal le remplacement fréquent : 10,3 Mt de CO₂e lui sont attribuées au Québec en 2023.</td></tr>
@@ -1051,38 +990,31 @@
     </table>
   </div>
 </section>
-
-<section class="answer" id="reponse" data-theme="night" aria-labelledby="reponse-titre">
-
-  <div class="oui" data-stage="3">
+<section class="answer" id="reponse" aria-labelledby="reponse-titre">
+  <div class="oui">
     <div class="oui-stage">
-      <p class="eyebrow">3.2 · Ma réponse</p>
       <h2 class="oui-title" id="reponse-titre"><span class="o o1">Oui,</span> <span class="o o2">à certaines conditions.</span></h2>
       <div class="oui-gauge" aria-hidden="true"><span>Problème</span><span class="trk"><i data-v="15 → 80"></i></span><span>Solution</span></div>
       <p class="gauge-story">En septembre, je voyais surtout le marketing comme un moyen de vendre. Notre projet m’a montré qu’on pouvait aussi s’en servir pour faciliter un premier pas, comme s’inscrire à une rencontre. Pour savoir si notre idée fonctionnait, il aurait fallu vérifier si davantage d’étudiants venaient réellement.</p>
     </div>
   </div>
-
   <div class="wrap">
-    <p class="answer-lede" data-scrub>Je reprends les six conditions proposées à la <a href="#s1">première séance</a> pour comparer Road Crew, notre mur, #TeamSeas et la publicité de Fiji.</p>
+    <p class="answer-lede">Je reprends les six conditions proposées à la <a href="#s1">première séance</a> pour comparer Road Crew, notre mur, #TeamSeas et la publicité de Fiji.</p>
   </div>
-
-  <!-- Les six conditions, en défilement horizontal -->
+  <!-- Les six conditions -->
   <div class="hscroll" aria-label="Les six conditions d'un impact crédible">
     <div class="hs-stage">
       <p class="eyebrow hs-label"><span>Les six conditions d'un impact crédible</span><span>Séance 1 → séance 15</span></p>
       <ol class="hs-track conditions">
-        <li><span class="n" aria-hidden="true">01</span><b>Pertinent</b><p>Le comportement visé compte réellement pour l'enjeu, et pas seulement pour l'image.</p><p class="ex">Les vêtements font environ 4 % de l'empreinte, le transport 34 %. Viser le geste le plus visible n'est pas viser le plus utile (<a href="#s2">S2</a>).</p></li>
-        <li><span class="n" aria-hidden="true">02</span><b>Capacitant</b><p>Le public garde le choix et gagne en capacité d'agir, au lieu de subir de la pression.</p><p class="ex">Road Crew offre une meilleure soirée plutôt qu'un reproche (<a href="#s4">S4</a>). Les dark patterns font l'inverse (<a href="#s3">S3</a>).</p></li>
-        <li><span class="n" aria-hidden="true">03</span><b>Cohérent</b><p>L'action concorde avec le modèle d'affaires : dire, faire et prouver vont ensemble.</p><p class="ex">Une marque peut améliorer chaque produit et augmenter son empreinte totale (<a href="#s10">S10</a>).</p></li>
-        <li><span class="n" aria-hidden="true">04</span><b>Proportionné</b><p>Le moyen respecte l'enjeu et les publics : pas de choc gratuit, pas de mise en scène de la détresse.</p><p class="ex">La peur n'aide que si l'action est claire (<a href="#s4">S4</a>). La générosité filmée pose la même question (<a href="#s12">S12</a>).</p></li>
-        <li><span class="n" aria-hidden="true">05</span><b>Mesurable</b><p>Des indicateurs proches du comportement réel sont définis avant de commencer.</p><p class="ex">Notre mur comptait des inscriptions ; il aurait fallu mesurer les présences (<a href="#s9">S9</a>, <a href="#s13">S13</a>).</p></li>
-        <li><span class="n" aria-hidden="true">06</span><b>Révisable</b><p>Les effets pervers et les critiques conduisent à changer l'action.</p><p class="ex">Le passage du mur d'intentions au mur d'inscriptions est venu d'une rétroaction (<a href="#s7">S7</a>).</p></li>
+        <li><b>Pertinent</b><p>Le comportement visé compte réellement pour l'enjeu, et pas seulement pour l'image.</p><p class="ex">Les vêtements font environ 4 % de l'empreinte, le transport 34 %. Viser le geste le plus visible n'est pas viser le plus utile (<a href="#s2">S2</a>).</p></li>
+        <li><b>Capacitant</b><p>Le public garde le choix et gagne en capacité d'agir, au lieu de subir de la pression.</p><p class="ex">Road Crew offre une meilleure soirée plutôt qu'un reproche (<a href="#s4">S4</a>). Les dark patterns font l'inverse (<a href="#s3">S3</a>).</p></li>
+        <li><b>Cohérent</b><p>L'action concorde avec le modèle d'affaires : dire, faire et prouver vont ensemble.</p><p class="ex">Une marque peut améliorer chaque produit et augmenter son empreinte totale (<a href="#s10">S10</a>).</p></li>
+        <li><b>Proportionné</b><p>Le moyen respecte l'enjeu et les publics : pas de choc gratuit, pas de mise en scène de la détresse.</p><p class="ex">La peur n'aide que si l'action est claire (<a href="#s4">S4</a>). La générosité filmée pose la même question (<a href="#s12">S12</a>).</p></li>
+        <li><b>Mesurable</b><p>Des indicateurs proches du comportement réel sont définis avant de commencer.</p><p class="ex">Notre mur comptait des inscriptions ; il aurait fallu mesurer les présences (<a href="#s9">S9</a>, <a href="#s13">S13</a>).</p></li>
+        <li><b>Révisable</b><p>Les effets pervers et les critiques conduisent à changer l'action.</p><p class="ex">Le passage du mur d'intentions au mur d'inscriptions est venu d'une rétroaction (<a href="#s7">S7</a>).</p></li>
       </ol>
-      <div class="hs-progress" aria-hidden="true"><span></span></div>
     </div>
   </div>
-
   <div class="wrap answer-body">
     <h3 class="h-sec">Quatre cas, six conditions</h3>
     <div class="matrix-wrap reveal">
@@ -1100,21 +1032,16 @@
       </table>
     </div>
         <p class="read">C’est Road Crew qui me fait répondre oui. L’équipe a compté des trajets et estimé les collisions évitées. Pour notre mur, je n’ai même pas un premier chiffre de fréquentation. Cette comparaison change ce que je mettrais en première page d’un bilan de campagne. J’y montrerais le geste observé, la méthode de calcul et ce qu’il reste à vérifier.</p>
-
     <h3 class="h-sec">L'objection que je ne peux pas écarter : qui paie ?</h3>
     <div class="prose">
       <p>Le marketing est presque entièrement financé par ceux qui ont intérêt à vendre davantage. Masse Critique estime que les ventes attribuées à la publicité pèsent 12,2 % de l’empreinte carbone restante dans son modèle <span class="cite">(<a href="#r-masse">2024</a>)</span>, et Équiterre <span class="cite">(<a href="#r-equiterre">2025</a>)</span> en conclut qu'il faut encadrer la publicité elle-même. C’est la limite que je vois à mon optimisme. Si mon travail est jugé uniquement sur les ventes, quel intérêt aurai-je à conseiller de moins acheter ?</p>
       <p>Mais elle vise surtout le marketing de vente. Road Crew est né d'un programme public de sécurité routière <span class="cite">(<a href="#r-karsten">Karsten et Rothschild, 2003</a>)</span>, #TeamSeas par des dons, notre mur par une association. Les mêmes outils peuvent donc être payés pour un autre objectif. Ma réponse dépend moins du marketing que de son financeur et du comportement auquel on accepte de le juger. C'est aussi ce que demandent Dekhili, Durif et Merle <span class="cite">(<a href="#r-dekhili">2023</a>)</span> : transformer les offres et les normes, pas seulement mieux vendre la transition.</p>
-
     </div>
-
     <h3 class="h-sec">Ce que le marketing ne peut pas faire seul</h3>
     <div class="prose">
         <p>Si je dis à une étudiante que la rencontre dure une heure, je peux la rassurer sur l’engagement demandé. Si elle travaille ce soir-là, la meilleure affiche du monde ne libérera pas son horaire. C’est à l’association de proposer un autre créneau. À plus grande échelle, rendre un choix possible peut demander un service, une infrastructure ou une règle publique.</p>
-
         <p><strong>Pourquoi passer de 48 à 80 ?</strong> En novembre, je pensais surtout aux marques auxquelles je faisais de moins en moins confiance. En décembre, en comparant les quatre cas, je me suis demandé ce que je pourrais faire moi-même avec ces outils. Road Crew a rendu le retour à la maison plus facile. Avec notre mur, on a essayé de rendre une première rencontre moins intimidante. On n’a pas testé notre idée, mais je vois désormais comment je pourrais mettre mon métier au service d’une cause. C’est ce potentiel de changement social que je situe à 80 sur 100.</p>
     </div>
-
     <figure class="trajectory">
       <figcaption class="eyebrow">L'évolution de ma position pendant la session</figcaption>
       <svg viewBox="0 0 620 256" role="img" aria-label="Ma position entre « un problème » et « une solution » : 15 en septembre, 20 à la fin du bloc 1, 45 à la fin du bloc 2, 48 à la fin du bloc 3, 80 en décembre.">
@@ -1133,35 +1060,29 @@
       </svg>
         <p class="source">Le 15 vient de ma réponse de départ. Les autres valeurs illustrent rétrospectivement les changements de regard décrits dans les quatre blocs.</p>
     </figure>
-
     <figure class="ba">
-      <figcaption class="eyebrow">Avant · après : glisser pour passer de septembre à décembre</figcaption>
+      <figcaption class="eyebrow">Mon point de vue en septembre et en décembre</figcaption>
       <div class="ba-box">
-        <div class="ba-pane ba-after"><p class="ba-tag">Après · décembre · 80 sur 100</p><p class="ba-text">Je vois comment je pourrais utiliser le marketing pour aider une association à accueillir de nouveaux membres. J’aimerais pouvoir leur demander ce qui leur a donné envie de revenir.</p></div>
-        <div class="ba-pane ba-before"><p class="ba-tag">Avant · septembre · 15 sur 100</p><p class="ba-text">« Le marketing, c'est de la publicité et de l'argent : un moyen d'enrichir les grandes entreprises. »</p></div>
+        <div class="ba-pane ba-after"><p class="ba-tag">Après — décembre — 80 sur 100</p><p class="ba-text">Je vois comment je pourrais utiliser le marketing pour aider une association à accueillir de nouveaux membres. J’aimerais pouvoir leur demander ce qui leur a donné envie de revenir.</p></div>
+        <div class="ba-pane ba-before"><p class="ba-tag">Avant — septembre — 15 sur 100</p><p class="ba-text">« Le marketing, c'est de la publicité et de l'argent : un moyen d'enrichir les grandes entreprises. »</p></div>
         <span class="ba-handle" aria-hidden="true"><i>↔</i></span>
         <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Glisser pour comparer ma vision de septembre et celle de décembre">
       </div>
     </figure>
-
     <section id="changement">
       <h3 class="h-sec">Ce que ce cours a changé pour moi</h3>
       <p class="finale">Je ne pensais pas que le marketing pouvait servir à autre chose qu’à faire de l’argent.</p>
       <p class="prose">Aujourd’hui, je vois comment je pourrais l’utiliser pour contribuer à quelque chose qui me tient à cœur. Je repense à notre capsule. J’étais fière d’avoir trouvé une façon de montrer notre idée pour une association qui préparerait des paniers pour les personnes en situation d’itinérance. Si on pouvait aller plus loin, j’aimerais surtout entendre un étudiant raconter pourquoi il est revenu donner un coup de main. En septembre, je n’aurais même pas pensé que ça pouvait faire partie de mon métier.</p>
     </section>
-
   </div>
 </section>
-
 <!-- ======================================================================
      4. RÉFÉRENCES
      Pour citer une source dans le texte : <a href="#r-identifiant">Auteur, année</a>
      ====================================================================== -->
-<section class="chapter refs" id="references" data-theme="paper" aria-labelledby="refs-titre">
+<section class="chapter refs" id="references" aria-labelledby="refs-titre">
   <header class="chapter-open wrap">
-    <span class="mega" aria-hidden="true">04</span>
-    <p class="eyebrow">Chapitre 4</p>
-    <h2 class="display" id="refs-titre" data-split>Bibliographie</h2>
+    <h2 class="display" id="refs-titre">Bibliographie</h2>
     <dl class="ref-count">
       <div><dt>Sources académiques</dt><dd data-count="20">20</dd></div>
       <div><dt>Ouvrages</dt><dd data-count="4">4</dd></div>
@@ -1169,7 +1090,6 @@
       <div><dt>Documents du cours et du projet</dt><dd data-count="9">9</dd></div>
     </dl>
   </header>
-
   <div class="refs-grid">
     <div>
       <h3>Sources académiques</h3>
@@ -1195,7 +1115,6 @@
         <li id="r-vredenburg">Vredenburg, J., Kapitan, S., Spry, A., &amp; Kemper, J. A. (2020). Brands taking a stand: Authentic brand activism or woke washing? <i>Journal of Public Policy &amp; Marketing, 39</i>(4), 444-460. <a href="https://doi.org/10.1177/0743915620947359">doi.org/10.1177/0743915620947359</a></li>
         <li id="r-white">White, K., Habib, R., &amp; Hardisty, D. J. (2019). How to SHIFT consumer behaviors to be more sustainable: A literature review and guiding framework. <i>Journal of Marketing, 83</i>(3), 22-49. <a href="https://doi.org/10.1177/0022242919825649">doi.org/10.1177/0022242919825649</a></li>
       </ul>
-
       <h3>Ouvrages</h3>
       <ul>
         <li id="r-cialdini">Cialdini, R. B. (2021). <i>Influence, new and expanded: The psychology of persuasion</i>. Harper Business.</li>
@@ -1204,7 +1123,6 @@
         <li id="r-thaler">Thaler, R. H., &amp; Sunstein, C. R. (2021). <i>Nudge: The final edition</i>. Penguin Books.</li>
       </ul>
     </div>
-
     <div>
       <h3>Sources professionnelles et médias</h3>
       <ul>
@@ -1230,7 +1148,6 @@
         <li id="r-thewrap">TheWrap (2025). MrBeast and Mark Rober raise over $40 million for clean water push. <i>TheWrap</i>. <a href="https://www.thewrap.com/mrbeast-mark-rober-raise-40-million-team-water/">thewrap.com</a></li>
         <li id="r-veltz">Veltz, P. (2023). L'effet rebond : quand la surconsommation annule les efforts de sobriété. <i>The Conversation</i>. <a href="https://theconversation.com/leffet-rebond-quand-la-surconsommation-annule-les-efforts-de-sobriete-197707">theconversation.com</a></li>
       </ul>
-
       <h3>Documents du cours et du projet</h3>
       <ul>
         <li id="r-cours">Durif, F. (2026). <i>MKG3311 Marketing à impact social : diapositives des séances 1 à 14</i>. ESG UQAM.</li>
@@ -1246,17 +1163,14 @@
     </div>
   </div>
 </section>
-
 </main>
-
-<footer class="site-footer" data-theme="night">
+<footer class="site-footer">
   <p class="bye" aria-hidden="true">Merci<em>.</em></p>
   <div class="wrap foot-grid">
     <p><span class="eyebrow">Déclaration d'usage de l'IA</span>J'ai utilisé Claude (Anthropic) et Codex (OpenAI) pour structurer ce journal, rédiger des propositions de texte à partir de mes réponses, de mes notes, des documents du cours et du rapport d'équipe, rechercher et vérifier des sources, et programmer ce site. Les expériences personnelles proviennent de mes réponses et de mon relevé. L’IA a aussi proposé des formulations pour les réflexions professionnelles et un questionnaire à choix multiples. J’ai choisi les réponses qui me correspondent, y compris les valeurs de l’aiguille après septembre. L'image du prototype et la capsule vidéo (Grok) ont été générées par IA dans le cadre du travail d'équipe.</p>
-    <p><span class="eyebrow">Journal de bord</span>MKG3311 Marketing à impact social · ESG UQAM · Automne 2026 · Groupe 21.<br><a class="totop" href="#top">Revenir au début ↑</a></p>
+    <p><span class="eyebrow">Journal de bord</span>MKG3311 Marketing à impact social — ESG UQAM — Automne 2026 — Groupe 21.<br><a class="totop" href="#top">Revenir au début</a></p>
   </div>
 </footer>
-
-<script src="js/main.js?v=1215b"></script>
+<script src="js/main.js?v=1215d"></script>
 </body>
 </html>
